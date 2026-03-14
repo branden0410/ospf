@@ -41,6 +41,3 @@ See added files
 ## Result
 
 Routers successfully formed an OSPF neighbor relationship and exchanged routes, allowing communication between both networks.
-
-
-Routers successfully formed an OSPF neighbor relationship and exchanged routes allowing communication between both networks.
